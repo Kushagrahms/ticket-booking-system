@@ -3,6 +3,7 @@ import os
 
 # These must be set BEFORE the app is imported, because settings are read at import time.
 os.environ.setdefault("JWT_SECRET", "test-secret-test-secret-test-secret-123456")
+os.environ.setdefault("BCRYPT_ROUNDS", "4")  # minimum cost; keeps the suite fast
 TEST_DB_URL = os.getenv(
     "TEST_DATABASE_URL", "postgresql+psycopg2://ticket:ticket@localhost:5432/ticketdb_test"
 )

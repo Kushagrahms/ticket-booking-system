@@ -10,6 +10,8 @@ class Settings(BaseSettings):
     jwt_secret: str
     jwt_algorithm: str = "HS256"
     jwt_expire_minutes: int = 60
+    # bcrypt work factor. 12 is a sound production default; tests lower it for speed.
+    bcrypt_rounds: int = 12
     # How long a seat hold protects tickets before they are released to everyone.
     hold_seconds: int = 120
     cors_origins: str = "http://localhost:5173"
