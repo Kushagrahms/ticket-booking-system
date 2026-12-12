@@ -23,7 +23,7 @@ services:
       db:
         condition: service_healthy
     environment:
-      DATABASE_URL: postgresql+psycopg2://ticket:ticket@db:5433/ticketdb
+      DATABASE_URL: postgresql+psycopg2://ticket:ticket@db:5432/ticketdb
       JWT_SECRET: ${JWT_SECRET:-dev-only-secret-change-me-before-deploying-123456}
       ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@example.com}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:-ChangeMe123!}
